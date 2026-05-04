@@ -92,6 +92,13 @@
             "api": "https://slapibf.com/api.php/provide/vod/at/json"
         },
         {
+            "key": "森林资源备用",
+            "name": "森林资源森林资源备用",
+            "type": 1,
+            "apitype": "json",
+            "api": "https://senlinzy.com/api.php/provide/vod/at/json"
+        },
+        {
             "key": "乐播资源",
             "name": "乐播资源",
             "type": 1,
