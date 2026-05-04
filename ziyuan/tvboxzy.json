@@ -93,7 +93,14 @@
         },
         {
             "key": "森林资源备用",
-            "name": "森林资源森林资源备用",
+            "name": "森林资源备用",
+            "type": 1,
+            "apitype": "json",
+            "api": "https://beiyong.slapibf.com/api.php/provide/vod/at/json"
+        },
+        {
+            "key": "森林资源原始",
+            "name": "森林资源原始",
             "type": 1,
             "apitype": "json",
             "api": "https://senlinzy.com/api.php/provide/vod/at/json"
