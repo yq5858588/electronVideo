@@ -124,7 +124,7 @@
             "name": "奥斯卡资源",
             "type": 1,
             "apitype": "json",
-            "api": "https://aosikazy.com/api.php/provide/vod/at/jsonsea/"
+            "api": "https://aosikazy2.com/api.php/provide/vod/at/jsonsea/"
         },
         {
             "key": "美少女资源",
